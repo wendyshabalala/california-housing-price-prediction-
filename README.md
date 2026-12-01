@@ -91,8 +91,8 @@ The test-set R² indicates that the model explains approximately 67.09% of the v
 - Scikit-learn
 
 **Project Files**
-_
-california_housing_price_prediction.ipynb – Contains the complete data analysis, preprocessing, model development, evaluation and interpretation workflow.
+
+- california_housing_price_prediction.ipynb – Contains the complete data analysis, preprocessing, model development, evaluation and interpretation workflow.
 
 **Conclusion**
 
