@@ -55,13 +55,13 @@ HistGradientBoosting achieved the strongest overall performance and was selected
 
 The tuned HistGradientBoosting model achieved the following results on the test set:
 
-Evaluation Metric         Result
-
-R² Score                  0.6709
-MAE                       0.3319
-MSE                       0.5322
-RMSE                      0.7295
-Cross-validation R²       0.7250
+|Evaluation Metric  |     Result |
+|---|---:|
+|R² Score |                 0.6709|
+|MAE  |                  0.3319 |
+|MSE  |                       0.5322|
+|RMSE |                     0.7295|
+|Cross-validation R²    |   0.7250 |
 
 The test-set R² indicates that the model explains approximately 67.09% of the variation in median house values.
 
